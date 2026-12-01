@@ -1,0 +1,95 @@
+{
+  "nama_model": "Varian 2 — penyetelan k-NN",
+  "tanggal_dibuat": "2026-12-01",
+  "versi_sklearn": "1.9.1",
+  "kolom_input": [
+    "year",
+    "selling_price",
+    "km_driven",
+    "seller_type",
+    "transmission",
+    "owner",
+    "brand"
+  ],
+  "fitur_numerik": [
+    "year",
+    "selling_price",
+    "km_driven"
+  ],
+  "fitur_kategorik": [
+    "seller_type",
+    "transmission",
+    "owner",
+    "brand"
+  ],
+  "nilai_kategorik": {
+    "seller_type": [
+      "Dealer",
+      "Individual",
+      "Trustmark Dealer"
+    ],
+    "transmission": [
+      "Automatic",
+      "Manual"
+    ],
+    "owner": [
+      "First Owner",
+      "Fourth & Above Owner",
+      "Second Owner",
+      "Test Drive Car",
+      "Third Owner"
+    ],
+    "brand": [
+      "Ambassador",
+      "Audi",
+      "BMW",
+      "Chevrolet",
+      "Datsun",
+      "Fiat",
+      "Ford",
+      "Honda",
+      "Hyundai",
+      "Isuzu",
+      "Jaguar",
+      "Jeep",
+      "Land",
+      "MG",
+      "Mahindra",
+      "Maruti",
+      "Mercedes-Benz",
+      "Mitsubishi",
+      "Nissan",
+      "OpelCorsa",
+      "Renault",
+      "Skoda",
+      "Tata",
+      "Toyota",
+      "Volkswagen",
+      "Volvo"
+    ]
+  },
+  "rentang_numerik": {
+    "year": [
+      1995.0,
+      2020.0
+    ],
+    "selling_price": [
+      20000.0,
+      5500000.0
+    ],
+    "km_driven": [
+      1.0,
+      806599.0
+    ]
+  },
+  "kelas": [
+    "CNG",
+    "Diesel",
+    "LPG",
+    "Petrol"
+  ],
+  "metrik_uji": {
+    "accuracy": 0.798,
+    "macro_f1": 0.4026
+  }
+}

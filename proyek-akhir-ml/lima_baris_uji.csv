@@ -1,0 +1,6 @@
+year,selling_price,km_driven,seller_type,transmission,owner,brand,y_aktual,y_prediksi_colab
+2016,275000,25000,Individual,Manual,First Owner,Hyundai,Petrol,Petrol
+2008,350000,80000,Individual,Manual,Second Owner,Mahindra,Diesel,Diesel
+2016,1250000,23670,Trustmark Dealer,Manual,First Owner,Mahindra,Diesel,Diesel
+2017,1035000,23000,Dealer,Automatic,First Owner,Hyundai,Petrol,Petrol
+2010,400000,130000,Individual,Automatic,Second Owner,Skoda,Diesel,Diesel
